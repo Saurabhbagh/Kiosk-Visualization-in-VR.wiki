@@ -11,4 +11,4 @@ They can add in the items they want to sell and add the scripts defineme and int
    
 # Video
 
-![](https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4)`
+![](https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4)
