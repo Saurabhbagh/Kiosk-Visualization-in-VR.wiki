@@ -11,6 +11,4 @@ They can add in the items they want to sell and add the scripts defineme and int
    
 # Video
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/d0NWU0rvAdU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ![](https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4https://github.com/Saurabhbagh/Kiosk-Visualization-in-VR/blob/master/Recordings/movie_001.mp4)`
